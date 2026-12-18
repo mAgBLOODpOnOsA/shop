@@ -10,3 +10,9 @@ The project includes a web server and Python environment for testing.
 npm install
 npm start
 ```
+
+## Команды проекта
+
+- npm start — запуск сервера
+- npm run dev — запуск с авто-перезагрузкой
+- python3 tools/check.py — проверка доступности внешнего ресурса
