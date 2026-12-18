@@ -21,3 +21,7 @@ npm start
 
 - src — исходный код
 - tools — вспомогательные скрипты
+
+## Использование
+
+Пример: curl http://localhost:3000/health
