@@ -25,3 +25,6 @@ npm start
 ## Использование
 
 Пример: curl http://localhost:3000/health
+
+## Автор
+Гайсин Тимур
